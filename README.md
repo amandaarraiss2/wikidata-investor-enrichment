@@ -8,3 +8,12 @@ Install the required package:
 
 ```bash
 pip install requests
+
+## Input
+
+Prepare a CSV file with a column containing investor names. The default column name is `investor`.
+
+## Run
+
+```bash
+python investor_wiki.py --input path/to/investors.csv --output investor_matches.csv
